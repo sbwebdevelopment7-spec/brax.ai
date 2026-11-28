@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080914">
+    <title>BRAX AI — Your Intelligent Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-top">
+                <a href="#" class="brand">
+                    <span class="brand-icon">B</span>
+                    <span>BRAX<span class="brand-light"> AI</span></span>
+                </a>
+
+                <button class="icon-btn close-sidebar" id="closeSidebar"
+                    aria-label="Close sidebar">✕</button>
+            </div>
+
+            <button class="new-chat-btn" id="newChatBtn">
+                <span>＋</span> New Chat
+            </button>
+
+            <div class="history-heading">YOUR CONVERSATIONS</div>
+            <div class="chat-history" id="chatHistory">
+                <p class="empty-history">Your chats will appear here.</p>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="profile">
+                    <div class="profile-avatar">B</div>
+                    <div class="profile-info">
+                        <strong>BRAX AI</strong>
+                        <span>Personal Assistant</span>
+                    </div>
+                    <span class="online-dot"></span>
+                </div>
+                <div class="sidebar-version">BRAX AI · FRONTEND PREVIEW</div>
+            </div>
+
+        </aside>
+
+        <!-- MAIN AREA -->
+        <main class="main">
+
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="icon-btn menu-btn" id="menuBtn"
+                        aria-label="Open sidebar">☰</button>
+                    <div class="topbar-title">
+                        <span class="mobile-brand">BRAXAI</span>
+                        <span class="assistant-label">
+                            <span class="status-dot"></span>
+                            AI ASSISTANT
+                        </span>
+                    </div>
+                </div>
+
+                
+<div class="topbar-right">
+    <span class="model-label">BRAX AI</span>
+
+    <button type="button" class="auth-open-btn" id="authOpenBtn">
+        Login / Signup
+    </button>
+
+    <div class="topbar-avatar" id="topbarAvatar">B</div>
+</div>
+
+            </header>
+
+            <!-- WELCOME SCREEN -->
+            <section class="welcome-screen" id="welcomeScreen">
+
+                <div class="orb-area">
+                    <div class="orb-glow"></div>
+
+                    <div class="orb-ring ring-one"></div>
+                    <div class="orb-ring ring-two"></div>
+                    <div class="orb-ring ring-three"></div>
+
+                    <div class="energy-orb" id="energyOrb">
+                        <div class="orb-core"></div>
+                        <div class="orb-wave wave-one"></div>
+                        <div class="orb-wave wave-two"></div>
+                        <div class="orb-wave wave-three"></div>
+                        <div class="orb-shine"></div>
+
+                        <!-- Subtle holographic feminine impression -->
+                        <svg class="orb-face" viewBox="0 0 120 150"
+                            xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true">
+                            <path d="M43 22 C28 29 22 48 27 69
+                                C29 82 38 91 42 101
+                                C46 111 44 124 55 132
+                                C66 140 80 130 82 118
+                                C84 107 93 100 96 87
+                                C103 62 94 36 77 24
+                                C67 17 53 17 43 22Z"
+                                fill="none" stroke="currentColor"
+                                stroke-width="1.5" opacity=".72"/>
+                            <path d="M35 62 Q45 55 53 62
+                                M64 62 Q75 55 84 61"
+                                fill="none" stroke="currentColor"
+                                stroke-width="1.4" opacity=".75"/>
+                            <path d="M58 64 Q54 78 62 82
+                                M53 94 Q63 99 72 93"
+                                fill="none" stroke="currentColor"
+                                stroke-width="1.4" opacity=".65"/>
+                        </svg>
+
+                        <span class="orb-particle particle-one"></span>
+                        <span class="orb-particle particle-two"></span>
+                        <span class="orb-particle particle-three"></span>
+                        <span class="orb-particle particle-four"></span>
+                    </div>
+                </div>
+
+                <div class="welcome-text">
+                    <div class="welcome-tag">
+                        <span class="tag-sparkle">✦</span>
+                        YOUR INTELLIGENT COMPANION
+                    </div>
+
+                    <h1>Welcome to <span>BRAX AI</span></h1>
+
+                    <p>
+                        A new way to think, create, explore and discover.
+                        <br>
+                        What would you like to do today?
+                    </p>
+                </div>
+
+                <div class="suggestion-grid">
+                    <button class="suggestion-card" data-prompt="Help me write something creative">
+                        <span class="suggestion-icon purple">✧</span>
+                        <span>
+                            <strong>Creative writing</strong>
+                            <small>Write something amazing</small>
+                        </span>
+                        <span class="suggestion-arrow">↗</span>
+                    </button>
+
+                    <button class="suggestion-card" data-prompt="Explain a difficult topic in simple words">
+                        <span class="suggestion-icon blue">⌘</span>
+                        <span>
+                            <strong>Learn something</strong>
+                            <small>Understand new concepts</small>
+                        </span>
+                        <span class="suggestion-arrow">↗</span>
+                    </button>
+
+                    <button class="suggestion-card" data-prompt="Give me some innovative project ideas">
+                        <span class="suggestion-icon pink">✦</span>
+                        <span>
+                            <strong>Get ideas</strong>
+                            <small>Discover new possibilities</small>
+                        </span>
+                        <span class="suggestion-arrow">↗</span>
+                    </button>
+
+                    <button class="suggestion-card" data-prompt="Help me write some JavaScript code">
+                        <span class="suggestion-icon cyan">⌘</span>
+                        <span>
+                            <strong>Write code</strong>
+                            <small>Build something useful</small>
+                        </span>
+                        <span class="suggestion-arrow">↗</span>
+                    </button>
+                </div>
+
+            </section>
+
+            <!-- CHAT MESSAGES -->
+            <section class="chat-screen hidden" id="chatScreen">
+                <div class="messages" id="messages"></div>
+            </section>
+
+            <!-- INPUT AREA -->
+            <footer class="input-area">
+                <form class="input-box" id="chatForm">
+                    <textarea
+                        id="messageInput"
+                        placeholder="Message BRAX AI..."
+                        rows="1"
+                        aria-label="Message BRAX AI"
+                    ></textarea>
+
+                    <div class="input-bottom">
+                        <div class="input-tools">
+                            <button
+    type="button"
+    class="tool-btn"
+    id="voiceCallBtn"
+    title="Voice Call — Coming Soon"
+>
+    ◉ <span>Voice</span>
+</button>
+                            <span class="input-divider"></span>
+                            <span class="input-hint">AI can make mistakes.</span>
+                        </div>
+
+                        <button type="submit" class="send-btn" id="sendBtn"
+                            aria-label="Send message">
+                            ↑
+                        </button>
+                    </div>
+                </form>
+
+                <p class="footer-note">
+                    Powered by <span>BBRAX AI</span> · Intelligent conversations, endless possibilities.
+                </p>
+            </footer>
+
+<!-- VOICE CALL COMING SOON MODAL -->
+<div class="voice-modal hidden" id="voiceModal">
+
+    <div class="voice-overlay" id="voiceOverlay"></div>
+
+    <div class="voice-modal-content">
+
+        <button
+            type="button"
+            class="voice-close-btn"
+            id="voiceCloseBtn"
+            aria-label="Close"
+        >
+            &times;
+        </button>
+
+        <div class="voice-icon">
+            ◉
+        </div>
+
+        <span class="voice-badge">COMING SOON</span>
+
+        <h2>Voice Call is Coming!</h2>
+
+        <p>
+            We're working on something exciting.
+            Soon, you will be able to talk with BRAX AI
+            using your voice.
+        </p>
+
+        <div class="voice-footer-text">
+            Stay Tuned · BRAX AI
+        </div>
+
+    </div>
+
+</div>
+
+        </main>
+
+       
+<!-- ===================================
+     BAGHI AI AUTHENTICATION MODAL
+=================================== -->
+
+<div class="auth-modal hidden" id="authModal">
+
+    <div class="auth-overlay" id="authOverlay"></div>
+
+    <div class="auth-container">
+
+        <button type="button" class="auth-close-btn" id="authCloseBtn">
+            &times;
+        </button>
+
+        <div class="auth-brand">
+            <div class="auth-logo">B</div>
+            <h2>BRAX <span>AI</span></h2>
+        </div>
+
+        <div class="auth-heading">
+            <h1 id="authTitle">Welcome Back</h1>
+            <p id="authSubtitle">
+                Login to continue your conversations.
+            </p>
+        </div>
+
+        <form id="authForm">
+
+            <div class="auth-field hidden" id="nameField">
+                <label for="authName">Full Name</label>
+                <input
+                    type="text"
+                    id="authName"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                >
+            </div>
+
+            <div class="auth-field">
+                <label for="authEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="authEmail"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+            </div>
+
+            <div class="auth-field">
+                <label for="authPassword">Password</label>
+                <input
+                    type="password"
+                    id="authPassword"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    minlength="8"
+                    required
+                >
+            </div>
+
+            <p class="auth-message" id="authMessage"></p>
+
+            <button type="submit" class="auth-submit-btn" id="authSubmitBtn">
+                Login
+            </button>
+
+        </form>
+
+        <div class="auth-switch">
+            <span id="authSwitchText">Don't have an account?</span>
+
+            <button type="button" id="authSwitchBtn">
+                Create Account
+            </button>
+        </div>
+
+        <p class="auth-security">
+            Secure authentication powered by BRAX AI.
+        </p>
+
+    </div>
+</div>
+
+    </div>
+
+   <!-- Supabase Library -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="supabase-config.js"></script>
+<script src="auth.js"></script>
+<!-- Baghi AI JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
